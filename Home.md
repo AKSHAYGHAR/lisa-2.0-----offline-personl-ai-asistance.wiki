@@ -44,7 +44,7 @@ Communication & team collaboration
 
 This project is a part of my learning journey!
 
-✅ How to Use (optional section if you want)
+ How to Use 
 bash
 Copy
 Edit
